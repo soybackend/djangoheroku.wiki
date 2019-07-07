@@ -1,5 +1,5 @@
 0. [Inicio](https://github.com/soybackend/djangoheroku/wiki)
-1. [Creación de cuenta](https://github.com/soybackend/djangoheroku/wiki/Paso-1)
+1. [Creación de cuenta](https://github.com/soybackend/djangoheroku/wiki/1.-Creación-de-cuenta)
 2. [Configuración de platafomra](https://github.com/soybackend/djangoheroku/wiki/Paso-2)
 3. [Configuración de CLI](https://github.com/soybackend/djangoheroku/wiki/Paso-3)
 4. [Despliegue de aplicación](https://github.com/soybackend/djangoheroku/wiki/Paso-4)
