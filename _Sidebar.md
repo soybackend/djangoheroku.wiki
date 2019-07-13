@@ -4,3 +4,4 @@
 3. [Configuración de CLI](https://github.com/soybackend/djangoheroku/wiki/3.-Configuración-de-CLI)
 4. [Despliegue de aplicación](https://github.com/soybackend/djangoheroku/wiki/4.-Despliegue-de-aplicación)
 5. [Pruebas](https://github.com/soybackend/djangoheroku/wiki/5.-Pruebas)
+6. [New Relic](https://github.com/soybackend/djangoheroku/wiki/6.-New-Relic)
