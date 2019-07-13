@@ -10,3 +10,4 @@ Los pasos a seguir en esta ocasión son:
 4. [Despliegue de aplicación](https://github.com/soybackend/djangoheroku/wiki/4.-Despliegue-de-aplicación)
 5. [Pruebas](https://github.com/soybackend/djangoheroku/wiki/5.-Pruebas)
 6. [New Relic](https://github.com/soybackend/djangoheroku/wiki/6.-New-Relic)
+7. [Pruebas de carga](https://github.com/soybackend/djangoheroku/wiki/Pruebas-de-carga)
